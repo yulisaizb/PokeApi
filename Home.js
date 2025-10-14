@@ -32,6 +32,7 @@ function generarLista(arraypokemones) {
 
 function Home(filtro){
     var root = document.getElementById("root");
+    root.innerHTML=""// pra hacer la separacion
     
     //buscador
     const buscador = document.createElement("input");
